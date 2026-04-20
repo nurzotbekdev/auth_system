@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  /* 🎨 Background */
+  --bg-main: #1E1E1E;
+  --bg-secondary: #2A2A2A;
+
+  /* 📦 Card / Container */
+  --card-dark: #111827;
+  --card-light: #1F2937;
+
+  /* 🔲 Input */
+  --input-bg: #374151;
+  --input-focus: #4B5563;
+  --input-placeholder: #9CA3AF;
+
+  /* 🔵 Button Gradient */
+  --btn-gradient-start: #6366F1;
+  --btn-gradient-end: #3B82F6;
+
+  /* 📝 Text */
+  --text-primary: #FFFFFF;
+  --text-secondary: #D1D5DB;
+
+  /* 🔤 Font */
+  --font-inter: "Inter", "Segoe UI", "Roboto", sans-serif;
+}
+
+/* font ishlatish */
+.Inter {
+  font-family: var(--font-inter);
+}
